@@ -34,6 +34,8 @@
 
 想要桌面快捷方式：右键 exe → 发送到 → 桌面快捷方式。
 
+> 国内网络访问 GitHub 偶尔很慢，直链下不动就 `git clone` 仓库，exe 就在 `bin\` 里。
+
 ## 从源码编译
 
 不需要装 SDK、不需要联网，用 Windows 自带的 csc：
@@ -61,7 +63,7 @@ Xtools\
 ├─ scripts\build.ps1  一键编译
 ├─ assets\Xtools.ico  应用图标
 ├─ docs\使用说明.md   详细用法
-├─ bin\               编译产物（gitignore）
+├─ bin\Xtools.exe     编译产物（仓库里附带一份，便于直接下载）
 ├─ data\              程序数据，自己创建和维护（本机内容不入库）
 └─ logs\              运行日志（gitignore）
 ```
